@@ -33,7 +33,10 @@
       "location": "",
       "radius": null,
       "must_have": [],
-      "exclude": []
+      "exclude": [
+        "25",
+        "32"
+      ]
     },
     {
       "name": "apple (copy)",
