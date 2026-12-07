@@ -17,7 +17,26 @@
   },
   "profiles": [
     {
-      "name": "apple",
+      "name": "midi",
+      "enabled": false,
+      "queries": [
+        "M-Audio Oxygen 49 MKV",
+        "M-Audio Oxygen Pro 49",
+        "Novation Launchkey 49 MK3",
+        "Novation Launchkey 49 MK4",
+        "Arturia KeyLab Essential 49 MK3"
+      ],
+      "price_min": 30,
+      "price_max": 100,
+      "pages": 3,
+      "category": "",
+      "location": "",
+      "radius": null,
+      "must_have": [],
+      "exclude": []
+    },
+    {
+      "name": "apple (copy)",
       "enabled": false,
       "queries": [
         "apple m2",
