@@ -18,7 +18,7 @@
   "profiles": [
     {
       "name": "midi",
-      "enabled": false,
+      "enabled": true,
       "queries": [
         "M-Audio Oxygen 49 MKV",
         "M-Audio Oxygen Pro 49",
